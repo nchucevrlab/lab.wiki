@@ -137,3 +137,5 @@ int main(int argc, const char* argv[])
 
 #### 編譯範例程式
 > g++ test.cpp -I/usr/local/include/opencv2 -I/usr/local/include/opencv -L/usr/local/lib -lopencv_core -lopencv_imgcodecs -lopencv_highgui
+
+> 本頁面翻譯自 [atinfinity/lab之Jetson TX2環境でのOpenCVビルド](https://github.com/atinfinity/lab/wiki/Jetson-TX2%E7%92%B0%E5%A2%83%E3%81%A7%E3%81%AEOpenCV%E3%83%93%E3%83%AB%E3%83%89#opencv-33)
