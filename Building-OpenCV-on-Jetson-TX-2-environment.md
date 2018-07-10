@@ -58,16 +58,16 @@ sudo apt-get -yV install python3-numpy python3-scipy python3-matplotlib
 ```
 
 #### 備註
-OpenCV 3.2から追加された<code>WITH_LAPACK</code>を有効し，LAPACK implementationとして[OpenBLAS](http://www.openblas.net/)を使う場合は以下のパッケージをインストールする必要があります（LAPACK implementationとして[ATLAS](https://sourceforge.net/projects/math-atlas/)も利用できるようです）．
+如果於OpenCV 3.2開啟<code>WITH_LAPACK</code>，以及使用LAPACK[OpenBLAS](http://www.openblas.net/)則需安裝下列套件（[ATLAS](https://sourceforge.net/projects/math-atlas/)可用於LAPACK）．
 
-OpenBLASを使う場合は以下の手順でパッケージをインストールできます。
+要使用OpenBLAS，需安裝下列套件。
 
 ```
 sudo apt-get -yV install libopenblas-dev
 sudo apt-get -yV install liblapacke-dev
 ```
 
-また，ATLASを使う場合は以下の手順でパッケージをインストールできます。
+要使用ATLAS，需安裝下列套件。
 
 ```
 sudo apt-get install libatlas-base-dev
