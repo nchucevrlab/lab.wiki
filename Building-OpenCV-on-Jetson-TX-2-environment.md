@@ -77,27 +77,28 @@ sudo apt-get install liblapacke-dev
 ---
 
 <a name="opencv_install_ubuntu1604"></a>
-### OpenCVのインストール
-#### ソースの入手
-<https://github.com/opencv/opencv/releases/tag/3.3.0>からopencv-3.3.0.tar.gzを入手して展開する
+### 安裝OpenCV
+#### 取得源碼
+<https://github.com/opencv/opencv/releases/tag/3.3.0>從中下載並將opencv-3.3.0.tar.gz解壓縮
 ```
+wget https://github.com/opencv/opencv/archive/3.3.0.tar.gz
 tar xfvz opencv-3.3.0.tar.gz
 ```
 
-#### CMakeの実行
-<https://gist.github.com/atinfinity/e049ba0d4f0e85ad36b06d08602d346c>を参考にCMakeを実行してMakefileを生成する
+#### 執行CMake
+<https://gist.github.com/atinfinity/e049ba0d4f0e85ad36b06d08602d346c>參照此鏈結執行CMake取得Makefile
 
-#### ビルド
+#### 建置
 ```
 make -j6
 ```
 
-#### インストール
+#### 安裝
 ```
 sudo make install
 ```
 
-#### ldconfigの実行
+#### 執行ldconfig
 ```
 sudo ldconfig
 ```
@@ -105,8 +106,8 @@ sudo ldconfig
 ---
 
 <a name="checking_ubuntu1604"></a>
-### 動作確認
-#### サンプルプログラム
+### 運行檢查
+#### 示範程式
 ```C++
 #include <opencv2/core.hpp>
 #include <opencv2/imgcodecs.hpp>
@@ -115,10 +116,10 @@ sudo ldconfig
 
 int main(int argc, const char* argv[])
 {
-  // 画像データをファイルから読み込む
+  // 由檔案讀取資料
   cv::Mat src = cv::imread("lena.jpg", cv::IMREAD_COLOR);
 
-  // 画像の読み込みに失敗したらエラー終了する
+  // 若讀取影像失敗，則
   if(src.empty())
   {
     std::cerr << "Failed to open image file." << std::endl;
