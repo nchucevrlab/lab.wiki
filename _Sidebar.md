@@ -6,4 +6,4 @@
 - [[於Jetson TX2上建置 OpenCV 環境]]
 
 ### Jetson
-- [[Jetson TX2]]
+- [[NVCaffe Install Jetson TX2]]
