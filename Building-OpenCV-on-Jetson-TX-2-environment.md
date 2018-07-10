@@ -107,7 +107,7 @@ sudo ldconfig
 
 <a name="checking_ubuntu1604"></a>
 ### 運行檢查
-#### 示範程式
+#### 範例程式
 ```C++
 #include <opencv2/core.hpp>
 #include <opencv2/imgcodecs.hpp>
@@ -119,7 +119,7 @@ int main(int argc, const char* argv[])
   // 由檔案讀取資料
   cv::Mat src = cv::imread("lena.jpg", cv::IMREAD_COLOR);
 
-  // 若讀取影像失敗，則
+  // 若讀取影像失敗，則輸出錯誤訊息並結束
   if(src.empty())
   {
     std::cerr << "Failed to open image file." << std::endl;
@@ -135,5 +135,5 @@ int main(int argc, const char* argv[])
 }
 ```
 
-#### サンプルプログラムのコンパイル
+#### 編譯範例程式
 > g++ test.cpp -I/usr/local/include/opencv2 -I/usr/local/include/opencv -L/usr/local/lib -lopencv_core -lopencv_imgcodecs -lopencv_highgui
